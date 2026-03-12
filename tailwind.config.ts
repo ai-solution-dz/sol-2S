@@ -47,6 +47,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        exam: {
+          header: "hsl(var(--exam-header-bg))",
+          "header-foreground": "hsl(var(--exam-header-fg))",
+          rule: "hsl(var(--exam-rule))",
+          section: "hsl(var(--exam-section-bg))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
