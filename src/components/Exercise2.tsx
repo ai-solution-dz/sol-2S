@@ -48,21 +48,56 @@ const Exercise2 = () => {
         </p>
         <Math tex="\frac{2x-3}{x-2} = 0 \Longleftrightarrow x = \frac{3}{2}" display />
 
-        <ul className="list-disc list-inside space-y-2 leading-loose">
-          <li>
-            إذا <Math tex={String.raw`x < \tfrac{3}{2}`} />: البسط <Math tex="< 0" /> والمقام <Math tex="< 0" /> فـ <Math tex="f(x) > 0" />
-          </li>
-          <li>
-            إذا <Math tex={String.raw`\tfrac{3}{2} < x < 2`} />: البسط <Math tex="> 0" /> والمقام <Math tex="< 0" /> فـ <Math tex="f(x) < 0" />
-          </li>
-          <li>
-            إذا <Math tex="x > 2" />: البسط <Math tex="> 0" /> والمقام <Math tex="> 0" /> فـ <Math tex="f(x) > 0" />
-          </li>
-        </ul>
+        <div className="overflow-x-auto rounded-lg border border-border">
+          <table className="w-full text-sm sm:text-base" dir="ltr">
+            <thead>
+              
+            </thead>
+            <tbody>
+              <tr>
+                <td className="border border-border px-3 py-2 font-semibold">المجال <Math tex="x" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex={String.raw`]-\infty, \tfrac{3}{2}]`} /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex={String.raw`x = \tfrac{3}{2}`} /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex={String.raw`[\tfrac{3}{2}, 2[`} /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="x = 2" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex={String.raw`]2, +\infty[`} /></td>
+              </tr>
+              <tr>
+                <td className="border border-border px-3 py-2 font-semibold"><Math tex="2x-3" /> (إشارة)</td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="-" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="0" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+              </tr>
+              <tr>
+                <td className="border border-border px-3 py-2 font-semibold"><Math tex="x-2" /> (إشارة)</td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="-" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="-" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="-" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="0" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+              </tr>
+              <tr>
+                <td className="border border-border px-3 py-2 font-semibold"><Math tex="f(x)" /> (إشارة)</td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="0" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="-" /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex={String.raw`\text{غير معرف}`} /></td>
+                <td className="border border-border px-3 py-2 text-center"><Math tex="+" /></td>
+              </tr>
+              <tr>
+                <td className="border border-border px-3 py-2 font-semibold">الوضعية بالنسبة لـ محور الفواصل</td>
+                <td className="border border-border px-3 py-2 text-center">فوق محور الفواصل</td>
+                <td className="border border-border px-3 py-2 text-center">يقطع محور الفواصل</td>
+                <td className="border border-border px-3 py-2 text-center">تحت محور الفواصل</td>
+                <td className="border border-border px-3 py-2 text-center">غير معرف (مستقيم عمودي مقارب)</td>
+                <td className="border border-border px-3 py-2 text-center">فوق محور الفواصل</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
 
-        <p className="leading-loose">
-          المنحنى يقطع محور <Math tex="Ox" /> عند <Math tex={String.raw`x = \tfrac{3}{2}`} />.
-        </p>
       </div>
 
       {/* (3) المشتقة وجدول التغيرات */}
@@ -128,6 +163,13 @@ const Exercise2 = () => {
           (يرسم المنحنى مع المستقيمات المقاربة <Math tex="x = 2" /> و <Math tex="y = 2" /> مع تمثيل نقاط خاصة مثل{' '}
           <Math tex={String.raw`(\tfrac{3}{2}, 0)`} /> و <Math tex="(0, \tfrac{3}{2})" />.)
         </p>
+        <div className="flex justify-center">
+          <img
+            src={new URL('../graph.png', import.meta.url).href}
+            alt="تمثيل المنحنى f(x)"
+            className="max-w-full sm:max-w-md h-auto rounded-lg border"
+          />
+        </div>
       </div>
 
       {/* (5) مركز التناظر */}

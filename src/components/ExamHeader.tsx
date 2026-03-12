@@ -14,7 +14,7 @@ const ExamHeader = () => {
         </div>
         <div className="space-y-1 sm:text-left">
           <p>ثانوية: الشهيد طيبي الطيب البيض</p>
-          <p dir="ltr" className="sm:text-left">2026/03/09</p>
+          <p dir="ltr" className="sm:text-left">2026/2025</p>
         </div>
       </div>
 

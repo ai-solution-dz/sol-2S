@@ -101,55 +101,37 @@ const Exercise1 = () => {
             يجب أن تحتوي النتيجة على كرة مرقمة بـ <Math tex="0" /> (إما{' '}
             <Math tex="R_0" /> أو <Math tex="G_0" />).
           </p>
-          <Math
-            tex="\#\{\text{حالات } B\} = 2 \cdot 5 + 5 \cdot 2 - 2 \cdot 2 = 10 + 10 - 4 = 16"
-            display
-          />
           <Math tex="P(B) = \frac{16}{25}" display />
         </div>
 
-        <div className="space-y-2">
-          <p className="leading-loose">
-            <strong>حساب <Math tex="P(A \cap B)" />:</strong> الحالات التي لونان مختلفان وواحد منهما يحمل رقم <Math tex="0" />:
-          </p>
-          <p className="leading-loose">
-            بالبحث في المصفوفة نجد أن عددها <Math tex="8" />.
-          </p>
-          <Math tex="P(A \cap B) = \frac{8}{25}" display />
-        </div>
+
 
         <div className="space-y-2">
-          <p className="leading-loose font-bold">إذن:</p>
+          <p className="leading-loose font-bold"></p>
+          <strong>حساب <Math tex="P(C)" />:</strong>
           <Math
-            tex="P(C) = P(A \cup B) = P(A) + P(B) - P(A \cap B) = \frac{12}{25} + \frac{16}{25} - \frac{8}{25} = \frac{20}{25} = \frac{4}{5}"
+            tex="P(C) = P(A \cup B) = \frac{20}{25} = \frac{4}{5}"
             display
           />
         </div>
 
-        {/* المتممات */}
+
         <div className="space-y-3">
-          <p className="font-bold">المتتمّمات المطلوبة:</p>
+            <strong>حساب <Math tex="P(\overline{A})" />:</strong>
           <Math
-            tex="\overline{A} = \text{حالتان نفس اللون} \Rightarrow \#\overline{A} = 9 + 4 = 13, \quad P(\overline{A}) = \frac{13}{25}"
+            tex="P(\overline{A}) = 1 - P(A) =  \frac{25}{25} - \frac{12}{25} = \frac{13}{25}"
             display
           />
-          <p className="leading-loose text-sm text-muted-foreground">
-            (9 حالات كلاهما أحمر، و4 حالات كلاهما أخضر).
-          </p>
+
+          <strong>حساب <Math tex="P(\overline{A})" />:</strong>
           <Math
-            tex="\overline{B} = \text{جداء غير صفري} \Rightarrow \{R_1, R_2, G_1\}, \quad \#\overline{B} = 3 \cdot 3 = 9, \quad P(\overline{B}) = \frac{9}{25}"
+            tex="P(\overline{B}) = 1 - P(B) =  \frac{25}{25} - \frac{16}{25} = \frac{9}{25}"
             display
           />
+          
+          <strong>حساب <Math tex="P(\overline{A})" />:</strong>
           <Math
-            tex="\overline{A} \cap \overline{B} = \text{نفس اللون وبدون أصفار}"
-            display
-          />
-          <div className="mr-4 space-y-1">
-            <p>كلاهما أحمر وغير صفري: <Math tex="2 \cdot 2 = 4" /></p>
-            <p>كلاهما أخضر وغير صفري: <Math tex="1 \cdot 1 = 1" /></p>
-          </div>
-          <Math
-            tex="\#(\overline{A} \cap \overline{B}) = 5, \quad P(\overline{A} \cap \overline{B}) = \frac{5}{25} = \frac{1}{5}"
+            tex="P(\overline{A} \cap  \overline{B}) = 1 - P(C) =  1 - \frac{4}{5} = \frac{1}{5}"
             display
           />
         </div>
